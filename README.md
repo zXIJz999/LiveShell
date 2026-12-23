@@ -71,3 +71,5 @@ to drop in place - every setting has a comment above it.
 [ZiZc3](https://github.com/ZiZc3)'s original [LiveShell](https://github.com/ZiZc3/LiveShell)
 for ps5 - this is the same idea ported to run inside Fusion's ShellUI plugin
 on ps4.
+
+[osm-made](https://github.com/osm-made) for Mono research.
